@@ -201,9 +201,7 @@ This project is licensed under the MIT License.
 - [React](https://reactjs.org/) for the UI framework
 - [CodeSandbox](https://codesandbox.io/) for inspiration
 
-## 📞 Contact
 
-For questions or support, please open an issue on GitHub.
 
 ---
 
