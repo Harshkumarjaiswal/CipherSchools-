@@ -1,0 +1,141 @@
+.app {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Dark Theme */
+.app.dark {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+}
+
+.app.dark .ide-container {
+  background-color: #252526;
+}
+
+.app.dark .sidebar {
+  background-color: #252526;
+  border-right: 1px solid #3e3e42;
+}
+
+.app.dark .sidebar-item {
+  color: #cccccc;
+}
+
+.app.dark .sidebar-item:hover {
+  background-color: #2a2d2e;
+}
+
+.app.dark .file-item {
+  color: #cccccc;
+  padding: 8px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app.dark .file-item:hover {
+  background-color: #2a2d2e;
+}
+
+.app.dark .file-item.active {
+  background-color: #37373d;
+  border-left: 2px solid #007acc;
+}
+
+.app.dark .toolbar {
+  background-color: #2d2d30;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.app.dark .toolbar-button {
+  background-color: #0e639c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.app.dark .toolbar-button:hover {
+  background-color: #1177bb;
+}
+
+/* Light Theme */
+.app.light {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.app.light .ide-container {
+  background-color: #f3f3f3;
+}
+
+.app.light .sidebar {
+  background-color: #f3f3f3;
+  border-right: 1px solid #d9d9d9;
+}
+
+.app.light .sidebar-item {
+  color: #333333;
+}
+
+.app.light .sidebar-item:hover {
+  background-color: #e8e8e8;
+}
+
+.app.light .file-item {
+  color: #333333;
+  padding: 8px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app.light .file-item:hover {
+  background-color: #e8e8e8;
+}
+
+.app.light .file-item.active {
+  background-color: #d0e8ff;
+  border-left: 2px solid #007acc;
+}
+
+.app.light .toolbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.app.light .toolbar-button {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.app.light .toolbar-button:hover {
+  background-color: #005a9e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ide-container {
+    flex-direction: column !important;
+  }
+  
+  .sidebar {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 40vh;
+  }
+}
+
